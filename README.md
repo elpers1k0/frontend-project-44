@@ -1,2 +1,38 @@
-### Hexlet tests and linter status:
-[![Actions Status](https://github.com/elpers1k0/frontend-project-44/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/elpers1k0/frontend-project-44/actions)
+### Игра: Проверка на чётность 
+
+| Победил | Проиграл |
+| :---: | :---: |
+| ![Победа](./even-success.gif) | ![Проигрыш](./even-fail.gif) |
+
+---
+
+### Игра: Калькулятор
+
+| Победил | Проиграл |
+| :---: | :---: |
+| ![Победа](./calc-success.gif) | ![Проигрыш](./calc-fail.gif) |
+
+---
+
+### Игра: Наибольший общий делитель 
+
+| Победил | Проиграл |
+| :---: | :---: |
+| ![Победа](./gcd-success.gif) | ![Проигрыш](./gcd-fail.gif) |
+
+---
+
+### Игра: Арифметическая прогрессия 
+
+| Победил | Проиграл |
+| :---: | :---: |
+| ![Победа](./progression-success.gif) | ![Проигрыш](./progression-fail.gif) |
+
+---
+
+### Игра: Проверка на простое число
+
+| Победил | Проиграл |
+| :---: | :---: |
+| ![Победа](./prime-success.gif) | ![Проигрыш](./prime-fail.gif) |
+
